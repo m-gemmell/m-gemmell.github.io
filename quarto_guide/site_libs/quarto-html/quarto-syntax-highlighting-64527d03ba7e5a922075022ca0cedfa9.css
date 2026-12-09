@@ -33,7 +33,7 @@
 
 /* other quarto variables */
 :root {
-  --quarto-font-monospace: "Fira Code";
+  --quarto-font-monospace: "Fira Mono";
 }
 
 /* syntax highlight based on Pandoc's rules */
@@ -230,4 +230,4 @@ code span.wa {
   content: "</";
 }
 
-/*# sourceMappingURL=ab07a652fb9378bf7f24d741fcf4d747.css.map */
+/*# sourceMappingURL=4efa0374770770b22934b6110816e317.css.map */
