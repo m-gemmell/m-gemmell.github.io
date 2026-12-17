@@ -49,7 +49,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-f0acb1c1fce28428041a9274c3c29858.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-f67246886944e50083e2833896a547e0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
 <link href="../site_libs/quarto-contrib/fontawesome-7-free-7.2.0/fontawesome.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
@@ -79,6 +79,16 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <style>
+div.callout-yellow.callout {
+  border-left-color: #fff740;
+}
+div.callout-yellow.callout-style-default .callout-header {
+  background-color: rgba(255, 247, 64, 0.13);
+}
+div.callout-yellow .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-yellow.callout-style-default .callout-icon::before, div.callout-yellow.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23fff740" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
 div.callout-pink-exclamation.callout {
   border-left-color: #ff65a3;
 }
@@ -92,16 +102,6 @@ div.callout-pink-exclamation.callout-style-default .callout-icon::before, div.ca
   font-style: normal;
   content: '\21' !important;
   background-image: none;
-}
-div.callout-yellow.callout {
-  border-left-color: #fff740;
-}
-div.callout-yellow.callout-style-default .callout-header {
-  background-color: rgba(255, 247, 64, 0.13);
-}
-div.callout-yellow .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-yellow.callout-style-default .callout-icon::before, div.callout-yellow.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23fff740" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 </style>
 
@@ -328,13 +328,22 @@ div.callout-yellow.callout-style-default .callout-icon::before, div.callout-yell
   <li><a href="#iris-garden" id="toc-iris-garden" class="nav-link" data-scroll-target="#iris-garden">(3) Iris Garden</a></li>
   <li><a href="#the-park" id="toc-the-park" class="nav-link" data-scroll-target="#the-park">(4) The Park</a></li>
   <li><a href="#nursery-glade" id="toc-nursery-glade" class="nav-link" data-scroll-target="#nursery-glade">(5) Nursery Glade</a></li>
-  <li><a href="#oxbury-house" id="toc-oxbury-house" class="nav-link" data-scroll-target="#oxbury-house">(6) Oxbury House</a></li>
-  <li><a href="#rare-space-garden" id="toc-rare-space-garden" class="nav-link" data-scroll-target="#rare-space-garden">(7) Rare Space Garden</a></li>
+  <li><a href="#oxbury-house" id="toc-oxbury-house" class="nav-link" data-scroll-target="#oxbury-house">(6) Oxbury House</a>
+  <ul class="collapse">
+  <li><a href="#gramophone-head" id="toc-gramophone-head" class="nav-link" data-scroll-target="#gramophone-head">Gramophone head</a></li>
+  </ul></li>
+  <li><a href="#rare-space-garden" id="toc-rare-space-garden" class="nav-link" data-scroll-target="#rare-space-garden">(7) Rare Space Garden</a>
+  <ul class="collapse">
+  <li><a href="#rotary-phone-head" id="toc-rotary-phone-head" class="nav-link" data-scroll-target="#rotary-phone-head">Rotary phone head</a></li>
+  </ul></li>
   <li><a href="#sakura-cherry-garden" id="toc-sakura-cherry-garden" class="nav-link" data-scroll-target="#sakura-cherry-garden">(8) Sakura Cherry Garden</a>
   <ul class="collapse">
   <li><a href="#frozen-petal" id="toc-frozen-petal" class="nav-link" data-scroll-target="#frozen-petal">Frozen petal</a></li>
   </ul></li>
-  <li><a href="#sundial-garden" id="toc-sundial-garden" class="nav-link" data-scroll-target="#sundial-garden">(9) Sundial Garden</a></li>
+  <li><a href="#sundial-garden" id="toc-sundial-garden" class="nav-link" data-scroll-target="#sundial-garden">(9) Sundial Garden</a>
+  <ul class="collapse">
+  <li><a href="#typewriter-head" id="toc-typewriter-head" class="nav-link" data-scroll-target="#typewriter-head">Typewriter head</a></li>
+  </ul></li>
   <li><a href="#witchers-wood" id="toc-witchers-wood" class="nav-link" data-scroll-target="#witchers-wood">(10) Witcher’s Wood</a></li>
   </ul></li>
   </ul>
@@ -355,7 +364,7 @@ div.callout-yellow.callout-style-default .callout-icon::before, div.callout-yell
 <h2 class="h2centre anchored" data-anchor-id="heather-gardens">(1) Heather Gardens</h2>
 <div class="grid-container">
 <div class="g-col">
-<p><img src="images/heather_garden.png" class="img-fluid"></p>
+<p><img src="images/heather_garden.png" class="img-fluid" style="rotate: -1deg"></p>
 </div>
 <div class="g-col">
 <p>Vibrant purple shrubs lie still in the calm. An enveloping aroma of heather creates a homely vibe.</p>
@@ -369,7 +378,7 @@ div.callout-yellow.callout-style-default .callout-icon::before, div.callout-yell
 <h2 class="h2centre anchored" data-anchor-id="herbaceous-garden">(2) Herbaceous Garden</h2>
 <div class="grid-container">
 <div class="g-col">
-<p><img src="images/herbaceous_garden.png" class="img-fluid"></p>
+<p><img src="images/herbaceous_garden.png" class="img-fluid" style="rotate: 2deg"></p>
 </div>
 <div class="g-col">
 <p>Where there was once herbs, now poppies of red, purple, yellow, and white have conquered the land. The poppies move together as if they share the same dream.</p>
@@ -384,7 +393,7 @@ div.callout-yellow.callout-style-default .callout-icon::before, div.callout-yell
 <h2 class="h2centre anchored" data-anchor-id="iris-garden">(3) Iris Garden</h2>
 <div class="grid-container">
 <div class="g-col">
-<p><img src="images/iris_garden.png" class="img-fluid"></p>
+<p><img src="images/iris_garden.png" class="img-fluid" style="rotate: 1deg"></p>
 </div>
 <div class="g-col">
 <p>A perfect circular garden of irises. In the centre the flowers are an all consuming black, made darker by the encircling yellow, orange, and red.</p>
@@ -403,7 +412,7 @@ div.callout-yellow.callout-style-default .callout-icon::before, div.callout-yell
 <h2 class="h2centre anchored" data-anchor-id="the-park">(4) The Park</h2>
 <div class="grid-container">
 <div class="g-col">
-<p><img src="images/the_park.png" class="img-fluid" width="500"></p>
+<p><img src="images/the_park.png" class="img-fluid" style="rotate: -2.5deg"></p>
 </div>
 <div class="g-col">
 <p>A large open space of grass with scatterings of trees. A deafening darkness descends from the sky. No stars, no moon, no light fills the void.</p>
@@ -418,7 +427,7 @@ div.callout-yellow.callout-style-default .callout-icon::before, div.callout-yell
 <h2 class="h2centre anchored" data-anchor-id="nursery-glade">(5) Nursery Glade</h2>
 <div class="grid-container">
 <div class="g-col">
-<p><img src="images/nursery_glade.png" class="img-fluid"></p>
+<p><img src="images/nursery_glade.png" class="img-fluid" style="rotate: -1.5deg"></p>
 </div>
 <div class="g-col">
 <p>The shrill of a screaming baby reaches out from the centre of the flower nursery. Its emitter shrouded by the quivering flower buds.</p>
@@ -434,7 +443,7 @@ div.callout-yellow.callout-style-default .callout-icon::before, div.callout-yell
 <h2 class="h2centre anchored" data-anchor-id="oxbury-house">(6) Oxbury House</h2>
 <div class="grid-container">
 <div class="g-col">
-<p><img src="images/oxbury_house.png" class="img-fluid"></p>
+<p><img src="images/oxbury_house.png" class="img-fluid" style="rotate: 1.5deg"></p>
 </div>
 <div class="g-col">
 <p>A grainy cacophony loudly blares out from the 13th century Manor house. A path flanked by <a href="https://en.wikipedia.org/wiki/Echium_wildpretii">Red bugloss</a> leads to its grand entrance. They are towering tapering plants covered in small sunset flowers beset by ravenous buzzing honey bees.</p>
@@ -451,9 +460,10 @@ div.callout-yellow.callout-style-default .callout-icon::before, div.callout-yell
 </ul>
 </div>
 </div>
-<div class="grid-text-pic">
-<section id="gramophone-head" class="level3 g-col">
+<section id="gramophone-head" class="level3">
 <h3 class="anchored" data-anchor-id="gramophone-head">Gramophone head</h3>
+<div class="grid-text-pic">
+<div class="g-col">
 <p><strong>STR</strong>: 10 <strong>DEX</strong>: 12 <strong>CTRL</strong>: 6<br> <strong>HP</strong>: 4</p>
 <p>Vinyl discus (d6)</p>
 <ul>
@@ -468,21 +478,18 @@ div.callout-yellow.callout-style-default .callout-icon::before, div.callout-yell
 <li>Record the noise then reverse the recording.</li>
 <li>Physically spin the record in reverse.</li>
 </ol>
-<p>Ritual step:</p>
-<blockquote class="blockquote">
-<p>“The fourth step is to play a heptatonic scale.”</p>
-</blockquote>
-</section>
+</div>
 <div class="g-col">
-
+<p><img src="images/guillotined/Gramophone_head_polaroid.png" class="img-fluid" style="rotate: 5.5deg"></p>
 </div>
 </div>
+</section>
 </section>
 <section id="rare-space-garden" class="level2 h2centre">
 <h2 class="h2centre anchored" data-anchor-id="rare-space-garden">(7) Rare Space Garden</h2>
 <div class="grid-container">
 <div class="g-col">
-<p><img src="images/rare_space_garden.png" class="img-fluid"></p>
+<p><img src="images/rare_space_garden.png" class="img-fluid" style="rotate: -2.5deg"></p>
 </div>
 <div class="g-col">
 <p>Clean geometric flat stones lead a path through this highly manicured garden. But this all changes in an instant as monstrous <a href="https://en.wikipedia.org/wiki/Venus_flytrap">Venus flytraps</a> burst greedily from the soils, their taco like heads devouring all other plants. Crown of lashes and murderous actions make them the new king conquerors of this domain.</p>
@@ -496,9 +503,10 @@ div.callout-yellow.callout-style-default .callout-icon::before, div.callout-yell
 </ul>
 </div>
 </div>
-<div class="grid-text-pic">
-<section id="rotary-phone-head" class="level3 g-col">
+<section id="rotary-phone-head" class="level3">
 <h3 class="anchored" data-anchor-id="rotary-phone-head">Rotary phone head</h3>
+<div class="grid-text-pic">
+<div class="g-col">
 <p><strong>STR</strong>: 6 <strong>DEX</strong>: 6 <strong>CTRL</strong>: 6 <strong>HP</strong>: 2</p>
 <p>Phone cable (d6)</p>
 <ul>
@@ -513,21 +521,18 @@ div.callout-yellow.callout-style-default .callout-icon::before, div.callout-yell
 <li>Replace old phone with newer phone.</li>
 <li>Repair rotary phone.</li>
 </ol>
-<p>Ritual step:</p>
-<blockquote class="blockquote">
-<p>“The third step is to lay seven flowers below the bell.”</p>
-</blockquote>
-</section>
+</div>
 <div class="g-col">
-
+<p><img src="images/guillotined/Rotary_phone_head_polaroid.png" class="img-fluid" style="rotate: 8deg"></p>
 </div>
 </div>
+</section>
 </section>
 <section id="sakura-cherry-garden" class="level2 h2centre">
 <h2 class="h2centre anchored" data-anchor-id="sakura-cherry-garden">(8) Sakura Cherry Garden</h2>
 <div class="grid-container">
 <div class="g-col">
-<p><img src="images/sakura_cherry_garden.png" class="img-fluid"></p>
+<p><img src="images/sakura_cherry_garden.png" class="img-fluid" style="rotate:0.5deg"></p>
 </div>
 <div class="g-col">
 <p>A solemn location where cherry blossom petals slowly but constantly fall and rise. Moonlight showcases the lives and deaths of petal homunculi, falling petal to playful child to burdened parent to withered elder to rising petal before the cycle begins anew.</p>
@@ -547,7 +552,7 @@ div.callout-yellow.callout-style-default .callout-icon::before, div.callout-yell
 <h2 class="h2centre anchored" data-anchor-id="sundial-garden">(9) Sundial Garden</h2>
 <div class="grid-container">
 <div class="g-col">
-<p><img src="images/sundial_garden.png" class="img-fluid"></p>
+<p><img src="images/sundial_garden.png" class="img-fluid" style="rotate: -2deg"></p>
 </div>
 <div class="g-col">
 <p>A garden surrounded by large manicured yew hedges. Plant beds lay bare and trampled, citron trees plucked of all their fruit. Dirt flows down the four grassy ramps to the central griffin topped sundial. It is surrounded by a wreath of flowers, nettles, and the yellow tentacled fruit of the <a href="https://en.wikipedia.org/wiki/Buddha%27s_hand">Buddha’s hand citron</a>.</p>
@@ -563,9 +568,10 @@ div.callout-yellow.callout-style-default .callout-icon::before, div.callout-yell
 </ul>
 </div>
 </div>
-<div class="grid-text-pic">
-<section id="typewriter-head" class="level3 g-col">
+<section id="typewriter-head" class="level3">
 <h3 class="anchored" data-anchor-id="typewriter-head">Typewriter head</h3>
+<div class="grid-text-pic">
+<div class="g-col">
 <p><strong>STR</strong>: 8 <strong>DEX</strong>: 10 <strong>CTRL</strong>: 14&nbsp; <br> <strong>HP</strong>: 3</p>
 <p>Typewriter clatter (d4 Stress)</p>
 <ul>
@@ -580,21 +586,18 @@ div.callout-yellow.callout-style-default .callout-icon::before, div.callout-yell
 <li>Provide paper to type out its message.</li>
 <li>Watch the keys and note the spelt out words.</li>
 </ol>
-<p>Ritual step:</p>
-<blockquote class="blockquote">
-<p>“The fifth step is to recite a heptasylabillic poem.”</p>
-</blockquote>
-</section>
+</div>
 <div class="g-col">
-
+<p><img src="images/guillotined/Typewriter_head_polaroid.png" class="img-fluid" style="rotate: -6.5deg"></p>
 </div>
 </div>
+</section>
 </section>
 <section id="witchers-wood" class="level2 h2centre">
 <h2 class="h2centre anchored" data-anchor-id="witchers-wood">(10) Witcher’s Wood</h2>
 <div class="grid-container">
 <div class="g-col">
-<p><img src="images/witchers_wood.png" class="img-fluid"></p>
+<p><img src="images/witchers_wood.png" class="img-fluid" style="rotate: 2.5deg"></p>
 </div>
 <div class="g-col">
 <p>A wood overgrown with thick razor sharp brambles. As you walk the crunching gravel path the sounds of crumbling trees can be heard from within.</p>
